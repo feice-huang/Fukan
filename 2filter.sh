@@ -1,0 +1,1 @@
+bash -lc 'shopt -s nullglob; for f in chapters_filtered/*_2.txt; do base="${f%_2.txt}.txt"; [ -f "$base" ] && cmp -s "$f" "$base" && rm "$f"; done'

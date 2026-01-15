@@ -1,0 +1,5 @@
+model_name_or_path: Qwen/Qwen3-8B
+adapter_name_or_path: your_save_path/qwen3-8b/lora/sft
+template: qwen3_nothink
+infer_backend: huggingface  # choices: [huggingface, vllm, sglang, ktransformers]
+trust_remote_code: true
